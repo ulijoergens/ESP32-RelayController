@@ -23,7 +23,13 @@ The device publishes its status only while publishing is enabled, which esp-fram
 
 ## Building
 
-With arduino-cli and the ESP32 Arduino core 3.x:
+arduino-cli needs the folder to have the same name as the sketch, so clone it as `ESP32MqttRelayController`:
+
+```sh
+git clone https://github.com/ulijoergens/ESP32-RelayController ESP32MqttRelayController
+```
+
+Then, with arduino-cli and the ESP32 Arduino core 3.x:
 
 ```sh
 arduino-cli compile --fqbn esp32:esp32:esp32:PartitionScheme=min_spiffs ESP32MqttRelayController
